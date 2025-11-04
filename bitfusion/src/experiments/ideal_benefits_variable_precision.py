@@ -1,8 +1,8 @@
 import os
-import src.benchmarks.benchmarks as benchmarks
+import bitfusion.src.benchmarks.benchmarks as benchmarks
 from collections import OrderedDict
 import pandas
-from src.utils.utils import lookup_pandas_dataframe
+from bitfusion.src.utils.utils import lookup_pandas_dataframe
 
 def ideal_benefits_variable_precision(mult_type, frequency, csv_file_name, default_dict={}):
     '''

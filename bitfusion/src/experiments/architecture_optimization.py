@@ -1,11 +1,11 @@
 import os
 import pandas
-from sram.sram_stats import get_sram_dataframe
-from src.simulator.simulator import Simulator
-from src.simulator.stats import Stats, get_energy_from_results
-from src.utils.utils import *
-import src.benchmarks.benchmarks as benchmarks
-from src.sweep.sweep import check_pandas_or_run
+from bitfusion.sram.sram_stats import get_sram_dataframe
+from bitfusion.src.simulator.simulator import Simulator
+from bitfusion.src.simulator.stats import Stats, get_energy_from_results
+from bitfusion.src.utils.utils import *
+import bitfusion.src.benchmarks.benchmarks as benchmarks
+from bitfusion.src.sweep.sweep import check_pandas_or_run
 from scipy.stats import gmean
 
 def optimize_area_allocation(

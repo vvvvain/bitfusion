@@ -706,7 +706,7 @@ def main():
 					DATALABEL_BOLD = sys.argv[i+1] 
 				elif option == '-benchnewline':
 					if len(sys.argv) <= (i+1):
-						print "Error: -benchnewline option not specified"
+						print( "Error: -benchnewline option not specified")
 						sys.exit(0)
 					if sys.argv[i+1] == 'False':
 						BENCH_NEWLINE = False
